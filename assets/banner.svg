@@ -1,12 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Luiz Fernando Ribeiro — Full Stack Developer, Laravel e Vue">
-  <rect width="1200" height="260" rx="14" fill="#0B1220"/>
-  <rect x="0" y="0" width="1200" height="40" rx="14" fill="#111A2E"/>
-  <rect x="0" y="26" width="1200" height="14" fill="#111A2E"/>
-  <circle cx="28" cy="20" r="6" fill="#F87171"/>
-  <circle cx="50" cy="20" r="6" fill="#FBBF24"/>
-  <circle cx="72" cy="20" r="6" fill="#34D399"/>
-  <text x="600" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748B">luiz@belo-horizonte: ~</text>
-  <text x="56" y="108" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#38BDF8">$ <tspan fill="#94A3B8">whoami</tspan></text>
-  <text x="56" y="168" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="#F8FAFC">Luiz Fernando Ribeiro</text>
-  <text x="56" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#38BDF8">Full Stack Developer · Laravel + Vue · PHP</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Luiz Fernando Ribeiro — Full Stack Developer, ecossistema MeEventos: MeChat, MeCheckIn, MeZy, MeConnect e MCP">
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#16223A" stroke-width="1"/></pattern>
+<radialGradient id="glow" cx="72%" cy="50%" r="45%"><stop offset="0" stop-color="#0EA5E9" stop-opacity="0.14"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="330" rx="14" fill="#0B1220"/>
+<rect width="1200" height="330" rx="14" fill="url(#g)"/>
+<rect width="1200" height="330" rx="14" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1199" height="329" rx="14" fill="none" stroke="#1E2A44"/>
+<text x="56" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#34D399">~/LuizFernandoFerri</text>
+<text x="56" y="172" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#F8FAFC">Luiz Fernando</text>
+<rect x="56" y="192" width="150" height="3" rx="1.5" fill="url(#bar)"/>
+<text x="56" y="228" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#94A3B8">Full Stack Developer · Laravel + Vue</text>
+<text x="56" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#64748B"><tspan fill="#38BDF8">&gt;</tspan> ecossistema MeEventos · whatsapp · pagamentos · ia</text>
+<path d="M690 165 C725.0 165 725.0 55 760 55" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="725.0" cy="110.0" r="2.5" fill="#38BDF8"/>
+<path d="M690 165 C725.0 165 725.0 127 760 127" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="725.0" cy="146.0" r="2.5" fill="#38BDF8"/>
+<path d="M690 165 C725.0 165 725.0 199 760 199" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="725.0" cy="182.0" r="2.5" fill="#38BDF8"/>
+<path d="M690 165 C725.0 165 725.0 271 760 271" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="725.0" cy="218.0" r="2.5" fill="#38BDF8"/>
+<path d="M880 55 C920.0 55 920.0 55 960 55" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="920.0" cy="55.0" r="2.5" fill="#38BDF8"/>
+<path d="M880 127 C920.0 127 920.0 127 960 127" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="920.0" cy="127.0" r="2.5" fill="#38BDF8"/>
+<path d="M880 199 C920.0 199 920.0 199 960 199" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="920.0" cy="199.0" r="2.5" fill="#38BDF8"/>
+<path d="M625 200 L625 256" fill="none" stroke="#2B3F63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="625" cy="228" r="2.5" fill="#38BDF8"/>
+<rect x="560" y="150" width="130" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="574" cy="165" r="4" fill="#38BDF8"/>
+<text x="588" y="170" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">meeventos</text>
+<text x="625.0" y="194" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">erp</text>
+<rect x="760" y="40" width="120" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="774" cy="55" r="4" fill="#25D366"/>
+<text x="788" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">mechat</text>
+<text x="820.0" y="84" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">atendimento</text>
+<rect x="760" y="112" width="120" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="774" cy="127" r="4" fill="#FB923C"/>
+<text x="788" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">mecheckin</text>
+<text x="820.0" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">credenciamento</text>
+<rect x="760" y="184" width="120" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="774" cy="199" r="4" fill="#34D399"/>
+<text x="788" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">mezy</text>
+<text x="820.0" y="228" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">pagamentos</text>
+<rect x="760" y="256" width="120" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="774" cy="271" r="4" fill="#4FC08D"/>
+<text x="788" y="276" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">meconnect</text>
+<text x="820.0" y="300" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">área do cliente</text>
+<rect x="560" y="256" width="130" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="574" cy="271" r="4" fill="#7AA2C8"/>
+<text x="588" y="276" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">mcp</text>
+<text x="625.0" y="300" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">mcp · oauth</text>
+<rect x="960" y="40" width="130" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="974" cy="55" r="4" fill="#25D366"/>
+<text x="988" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">whatsapp</text>
+<text x="1025.0" y="84" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">wuzapi · waba</text>
+<rect x="960" y="112" width="130" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="974" cy="127" r="4" fill="#3DDC84"/>
+<text x="988" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">android</text>
+<text x="1025.0" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">app pos</text>
+<rect x="960" y="184" width="130" height="30" rx="8" fill="#0F1A30" stroke="#2B3F63"/>
+<circle cx="974" cy="199" r="4" fill="#FFD859"/>
+<text x="988" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E2E8F0">pix</text>
+<text x="1025.0" y="228" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#64748B">pix · celcoin</text>
 </svg>
